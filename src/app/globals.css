@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Solvane design tokens ───────────────────────── */
+@theme {
+  --color-abyss: #04140f;
+  --color-forest: #0a2a22;
+  --color-pine: #0f3d33;
+  --color-teal: #13756a;
+  --color-lagoon: #1fa394;
+  --color-turquoise: #7fe0d2;
+  --color-mist: #eaf4f1;
+  --color-electric: #2e7bff;
+  --color-ink: #0b1f1a;
+  --color-ink-muted: #4a615b;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 28px;
+  --radius-field: 16px;
+  --radius-media: 24px;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-float: 0 30px 80px -40px rgb(4 20 15 / 0.55);
+}
+
+:root {
+  --dur-ui: 220ms;
+  --dur-reveal: 900ms;
+  --dur-hero: 1400ms;
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-mist);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-turquoise);
+  color: var(--color-abyss);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-electric);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* ───────────────────────── Type scale ───────────────────────── */
+.t-display {
+  /* scales with width, but never so tall that the hero overflows short laptop screens */
+  font-size: clamp(2.75rem, min(6.2vw, 10svh), 6.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+}
+.t-h2 {
+  font-size: clamp(2rem, 3.6vw, 3.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+.t-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ───────────────────────── Glass ───────────────────────── */
+.glass {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.18), rgb(255 255 255 / 0.08));
+  border: 1px solid rgb(255 255 255 / 0.28);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    var(--shadow-float);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+}
+.glass-strong {
+  background: rgb(10 42 34 / 0.55);
+  border: 1px solid rgb(255 255 255 / 0.16);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass {
+    background: rgb(10 42 34 / 0.72);
+  }
+  .glass-strong {
+    background: rgb(10 42 34 / 0.92);
+  }
+}
+
+/* ───────────────────────── Hero media ───────────────────────── */
+.hero-media img {
+  animation: kenburns 18s var(--ease-out-soft) both;
+  transform-origin: 62% 40%;
+}
+@keyframes kenburns {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Line-mask reveal for headlines */
+.reveal-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+}
+.reveal-line > span {
+  display: block;
+  animation: rise var(--dur-hero) var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 110ms + 200ms);
+}
+@keyframes rise {
+  from {
+    transform: translateY(105%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up var(--dur-reveal) var(--ease-out-soft) both;
+  animation-delay: calc(var(--d, 0) * 1ms);
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Gentle float for hero cards */
+.float-slow {
+  animation: float 9s ease-in-out infinite;
+}
+@keyframes float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -8px;
+  }
+}
+
+/* ───────────────────────── Reduced motion ───────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 200ms !important;
+  }
+  .hero-media img {
+    animation: none;
+  }
+  .float-slow {
+    animation: none;
+  }
+}
