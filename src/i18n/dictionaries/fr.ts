@@ -1,3 +1,4 @@
+import pagesFr from "./pages-fr";
 import type { Dictionary } from "./en";
 
 const fr: Dictionary = {
@@ -53,6 +54,7 @@ const fr: Dictionary = {
       { title: "Stockage & pilotage", text: "Batteries et contrôle intelligent pour garder le courant quand le réseau fait défaut." },
     ],
   },
+  ...pagesFr,
   footer: {
     disclaimer:
       "Solvane Energy est une marque fictive : un concept de design et de développement par bader.salis. Les projets, témoignages et chiffres sont illustratifs.",

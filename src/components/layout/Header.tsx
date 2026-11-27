@@ -70,7 +70,11 @@ export function Header({ lang, nav, a11y }: Props) {
   }, [open, close]);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
+    <header
+      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${
+        condensed ? "bg-forest/90 shadow-[0_8px_30px_rgba(4,20,15,0.25)] backdrop-blur-xl" : ""
+      }`}
+    >
       <a
         href="#main"
         className="absolute left-4 top-3 -translate-y-24 rounded-full bg-white px-4 py-2 text-sm font-medium text-ink focus:translate-y-0"

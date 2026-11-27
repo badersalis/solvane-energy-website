@@ -166,6 +166,36 @@ body {
   }
 }
 
+/* ───────────────────────── Scroll reveal ───────────────────────── */
+.reveal {
+  transition:
+    opacity var(--dur-reveal) var(--ease-out-soft),
+    transform var(--dur-reveal) var(--ease-out-soft);
+  transition-delay: calc(var(--d, 0) * 1ms);
+}
+.reveal[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+/* Brand grade for photography */
+.graded {
+  filter: saturate(0.9) contrast(1.02);
+}
+
+/* Native disclosure marker reset */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Range input in brand colours */
+.range {
+  accent-color: var(--color-lagoon);
+}
+
 /* ───────────────────────── Reduced motion ───────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   html {

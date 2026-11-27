@@ -26,12 +26,12 @@ Execution order: 0 → 1 → 2 → **CP1** → 4 → 5 (local) → 6 → 7 → 9
 | 0 | Intake + GO | **done** | docs/project-brief.md | 2026-11-27 |
 | 1 | Requirements + UX (journeys, IA, flows) | done | docs/requirements.md (F1–F7 user stories + ACs), docs/design/ux-spec.md (IA, 3 journeys, flows) | 2026-11-27 |
 | 2 | Design direction (name clearance, identity, tokens, assets, coded hero) | done | docs/design/visual-direction.md; wordmark src/components/brand/Logo.tsx; hero built (build ✅, tsc ✅, lint ✅); captures docs/design/cp1/*.png; assets logged in docs/brand/asset-register.csv | 2026-11-27 |
-| CP1 | Checkpoint: direction + coded hero | **awaiting freelancer** | docs/design/cp1/ | 2026-11-27 |
+| CP1 | Checkpoint: direction + coded hero | done: approved by freelancer ("go ahead"); headline, still hero kept | docs/design/cp1/ | 2026-11-27 |
 | 3 | UX + Figma | **dropped** (D-005) | | 2026-11-27 |
-| 4 | Architecture | pending | | |
-| 5 | Local repo + demo submission adapter (no backend) | pending | | |
-| 6 | Build | pending | | |
-| 7 | QA + security | pending | | |
+| 4 | Architecture | done | docs/architecture/system-overview.md, docs/security/threat-model.md, D-010/D-011 | 2026-11-27 |
+| 5 | Local repo + demo submission adapter (no backend) | done | local git `main`, origin added (never pushed); src/lib/quote.ts `submitQuote` demo adapter (no network, unit-tested) | 2026-11-27 |
+| 6 | Build | done | 39 static pages EN/FR (home, 4 solutions, 6 case studies + gallery/lightbox, estimator, contact, about, privacy, global 404), sitemap.ts/robots.ts, OG + favicons, .github/workflows/deploy.yml (written, not run); lint ✅ tsc ✅ vitest 22/22 ✅ build ✅; Windows segment-file workaround scripts/fix-segments.mjs | 2026-11-27 |
+| 7 | QA + security + production readiness (sitemap, robots, SEO, performance, cookies, privacy) | in-progress | | 2026-11-27 |
 | 8 | Deploy | **freelancer** (D-006) | | 2026-11-27 |
 | 9 | Deliverables (incl. push/deploy instructions) | pending | | |
 | 10 | Showcase: **Behance graphics + copy (product & UX)** → LinkedIn → Instagram → TikTok drafts | pending | | |
@@ -39,5 +39,4 @@ Execution order: 0 → 1 → 2 → **CP1** → 4 → 5 (local) → 6 → 7 → 9
 | 11 | Retrospective | pending | | |
 
 ## Blockers & decisions needed
-- **CP1:** freelancer review of the visual direction and coded hero (see docs/design/cp1/).
 - Open: hero video. Still image + Ken Burns ships unless a free clip within the 4 MB budget is found in phase 6.

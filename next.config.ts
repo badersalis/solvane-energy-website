@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   basePath,
   images: { unoptimized: true },
+  experimental: { globalNotFound: true },
   turbopack: {
     rules: {
       "*.css": {

@@ -1,3 +1,4 @@
+import pagesEn from "./pages-en";
 const en = {
   meta: {
     title: "Solvane Energy | Clean energy, engineered for open skies",
@@ -51,6 +52,7 @@ const en = {
       { title: "Storage & management", text: "Batteries and smart controls that keep power on when the grid is not." },
     ],
   },
+  ...pagesEn,
   footer: {
     disclaimer:
       "Solvane Energy is a fictional brand: a design & development concept by bader.salis. Projects, testimonials and figures are illustrative.",

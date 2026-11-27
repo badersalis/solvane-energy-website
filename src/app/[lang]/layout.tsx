@@ -6,6 +6,8 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
+import { asset } from "@/lib/asset";
+import { SITE_INDEXABLE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -22,10 +24,12 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   if (!hasLocale(lang)) return {};
   const t = getDictionary(lang);
   return {
+    metadataBase: new URL(`${SITE_URL}/`),
     title: t.meta.title,
     description: t.meta.description,
-    alternates: { languages: { en: "/en/", fr: "/fr/" } },
-    robots: { index: false, follow: false }, // concept site
+    applicationName: SITE_NAME,
+    icons: { icon: asset("/favicon.svg"), apple: asset("/apple-touch-icon.png") },
+    robots: SITE_INDEXABLE ? { index: true, follow: true } : { index: false, follow: false },
   };
 }
 
