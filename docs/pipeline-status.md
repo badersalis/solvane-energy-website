@@ -33,8 +33,8 @@ Execution order: 0 → 1 → 2 → **CP1** → 4 → 5 (local) → 6 → 7 → 9
 | 6 | Build | done | 39 static pages EN/FR (home, 4 solutions, 6 case studies + gallery/lightbox, estimator, contact, about, privacy, global 404), sitemap.ts/robots.ts, OG + favicons, .github/workflows/deploy.yml (written, not run); lint ✅ tsc ✅ vitest 22/22 ✅ build ✅; Windows segment-file workaround scripts/fix-segments.mjs | 2026-11-27 |
 | 7 | QA + security + production readiness (sitemap, robots, SEO, performance, cookies, privacy) | done | docs/test-plan.md (Playwright 101 ✅, axe 0 serious/critical, Vitest 22 ✅, audit 0, secret scan clean, base-path build ✅); docs/production-readiness.md; docs/qa/lighthouse/ (perf 91–100, a11y 100, BP 100) | 2026-11-27 |
 | 8 | Deploy | **freelancer** (D-006) | | 2026-11-27 |
-| 9 | Deliverables (incl. push/deploy instructions) | pending | | |
-| 10 | Showcase: **Behance graphics + copy (product & UX)** → LinkedIn → Instagram → TikTok drafts | pending | | |
+| 9 | Deliverables (incl. push/deploy instructions) | done | README.md, docs/deliverables/README.md (links, runbook, push steps, known issues) | 2026-11-27 |
+| 10 | Showcase: **Behance graphics + copy (product & UX)** → LinkedIn → Instagram → TikTok drafts | done (drafts) | docs/content/ (Behance cover + 12 modules + GIF, LinkedIn, Instagram 5 slides, TikTok script + vertical footage); all marked draft | 2026-11-27 |
 | CP2 | Checkpoint: final site + showcase review | pending | | |
 | 11 | Retrospective | pending | | |
 

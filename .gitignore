@@ -52,3 +52,6 @@ next-env.d.ts
 # Playwright
 /test-results/
 /playwright-report/
+
+# Raw showcase captures (regenerate with scripts/showcase/capture-states.mjs)
+/docs/content/behance/captures/
