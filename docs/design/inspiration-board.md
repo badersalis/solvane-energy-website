@@ -51,4 +51,9 @@ Filled in by `visual-direction` and `ui-ux-design`, and checked at design QA.
 
 | Inspiration # | Adopted as (token, component, effect) | Where in the product | Implemented and verified? |
 |---|---|---|---|
-| | | | |
+| 1 | Full-bleed landscape hero; frosted pill nav; floating glass cards (re-composed into a right column, own copy, figures labelled illustrative) | Home hero, Header | ✅ CP1 captures |
+| 2 | Tokens forest/pine/teal/lagoon/turquoise/mist + electric accent; teal photo grade | globals.css `@theme` | ✅ |
+| 3 | `.glass` / `.glass-strong` surfaces with no-blur fallback | Nav, hero cards, language switch | ✅ |
+| 4 | Geist display scale clamp(…, min(6.2vw,10svh), 6.25rem) | Headlines | ✅ |
+| 5 | Line-mask headline reveal, fade-up stagger, Ken Burns, desktop parallax; reduced-motion overrides | Hero | ✅ (rest of motion in phase 6) |
+| 6 | Unsplash Y9wuiqNawrA wide + portrait crop | Hero | ✅ |
