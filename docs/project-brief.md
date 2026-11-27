@@ -77,7 +77,7 @@ Resulting phase order: 0 → 1 → 2 → **CP1** → 4 → 5 (local only) → 6 
 - Platforms, in priority order: **Behance → LinkedIn → Instagram → TikTok** (drafts only).
 - **Behance focus:** explain the product and the user experience behind it. A sequence of graphics with short copy: hero/cover → the problem and who it's for → user journeys and IA → key flows (estimator → quote, project discovery, mobile nav) → interaction and motion decisions → responsive and accessibility → visual system (wordmark, palette, type, glass components) → outcomes (what was built; no invented metrics) → credit and CTA.
 - Credit line: **"Designed & built by bader.salis"**. Role line: Product Designer & Full-stack Product Engineer.
-- CTA: Email awesomebss39@gmail.com. Portfolio: behance.net/theawesomebss.
+- CTA: the freelancer email from the freelancer-lab profile (kept out of this public repo). Portfolio: behance.net/theawesomebss.
 - Framing: "a concept brand I designed and built". Never presented as a real company or client.
 - Restrictions: no real client identities or personal contact details, no fabricated real-world claims, no presenting illustrative figures as achievements, and no mention of or resemblance to Sunrock or any other real solar brand.
 

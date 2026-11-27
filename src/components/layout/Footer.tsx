@@ -18,7 +18,7 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary["footer"] }) {
             {t.credit} ·{" "}
             <a
               href="https://www.behance.net/theawesomebss"
-              className="text-turquoise underline-offset-4 hover:underline"
+              className="text-turquoise underline underline-offset-4 hover:text-white"
               rel="noopener"
               target="_blank"
             >

@@ -7,7 +7,7 @@ export function IllustrativeBadge({ label, tone = "light" }: { label: string; to
   return (
     <span
       className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[0.7rem] font-medium tracking-wide uppercase ${
-        tone === "dark" ? "bg-white/10 text-turquoise" : "bg-teal/10 text-teal"
+        tone === "dark" ? "bg-white/10 text-turquoise" : "bg-teal/10 text-pine"
       }`}
     >
       <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current" />

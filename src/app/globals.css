@@ -125,8 +125,8 @@ body {
 }
 .reveal-line > span {
   display: block;
-  animation: rise var(--dur-hero) var(--ease-out-soft) both;
-  animation-delay: calc(var(--i, 0) * 110ms + 200ms);
+  animation: rise 1000ms var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 90ms + 60ms);
 }
 @keyframes rise {
   from {

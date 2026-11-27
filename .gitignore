@@ -48,3 +48,7 @@ next-env.d.ts
 /references/
 /docs/design/inspiration/*
 !/docs/design/inspiration/README.md
+
+# Playwright
+/test-results/
+/playwright-report/

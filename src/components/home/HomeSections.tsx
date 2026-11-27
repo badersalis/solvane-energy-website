@@ -209,7 +209,7 @@ export function Testimonials({ t }: { t: Dictionary["testimonials"] }) {
           {t.items.map((it, i) => (
             <Reveal as="li" key={it.who} delay={i * 100}>
               <figure className="flex h-full flex-col rounded-[var(--radius-card)] border border-ink/8 bg-white p-8">
-                <span aria-hidden="true" className="text-5xl leading-none font-semibold text-lagoon">
+                <span aria-hidden="true" className="text-5xl leading-none font-semibold text-teal">
                   “
                 </span>
                 <blockquote className="mt-4 text-lg leading-relaxed text-ink">{it.quote}</blockquote>

@@ -48,8 +48,10 @@ export function ProjectFilter({
       <p className="sr-only" aria-live="polite">
         {n === 0 ? empty : countLabel.replace("{n}", String(n))}
       </p>
-      <style>{`[data-filter]:not([data-filter="all"]) [data-category]{display:none}
-${keys.map((k) => `[data-filter="${k}"] [data-category="${k}"]{display:block}`).join("\n")}`}</style>
+      <style>{keys
+        .filter((k) => k !== "all")
+        .map((k) => `[data-filter="${k}"] [data-category]:not([data-category="${k}"]){display:none}`)
+        .join(" ")}</style>
       <div className="mt-10">{children}</div>
     </div>
   );

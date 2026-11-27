@@ -1,0 +1,16 @@
+export const PAGES = [
+  "/en/",
+  "/fr/",
+  "/en/solutions/",
+  "/en/solutions/residential/",
+  "/fr/solutions/storage/",
+  "/en/projects/",
+  "/en/projects/thies-hybrid/",
+  "/fr/projects/cocody-residence/",
+  "/en/estimator/",
+  "/fr/estimator/",
+  "/en/contact/",
+  "/en/about/",
+  "/en/privacy/",
+  "/fr/privacy/",
+];

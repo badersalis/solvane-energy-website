@@ -49,7 +49,7 @@ export default async function SolutionsPage({ params }: PageProps<"/[lang]/solut
                   />
                 </div>
                 <div className="flex flex-col p-7 sm:p-10">
-                  <span className="tabular text-sm font-medium text-lagoon">0{i + 1}</span>
+                  <span className="tabular text-sm font-medium text-teal">0{i + 1}</span>
                   <h2 className="mt-6 text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold tracking-tight text-ink">{s.title[lang]}</h2>
                   <p className="mt-4 max-w-[46ch] text-lg leading-relaxed text-ink-muted">{s.short[lang]}</p>
                   <dl className="mt-8 grid grid-cols-2 gap-4 border-t border-ink/8 pt-6 text-sm">

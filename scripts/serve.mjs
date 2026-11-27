@@ -3,6 +3,7 @@
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
+import { gzipSync } from "node:zlib";
 
 const port = Number(process.argv[2] ?? 4173);
 const basePath = process.argv[3] ?? "";
@@ -37,7 +38,13 @@ createServer(async (req, res) => {
   }
   try {
     const body = await readFile(file);
-    res.setHeader("content-type", types[extname(file)] ?? "application/octet-stream");
+    const ext = extname(file);
+    res.setHeader("content-type", types[ext] ?? "application/octet-stream");
+    // Gzip text like GitHub Pages does, so local Lighthouse runs are realistic.
+    if ([".html", ".js", ".css", ".json", ".svg", ".txt"].includes(ext) && /gzip/.test(req.headers["accept-encoding"] ?? "")) {
+      res.setHeader("content-encoding", "gzip");
+      return void res.end(gzipSync(body));
+    }
     res.end(body);
   } catch {
     res.writeHead(404).end("not found");

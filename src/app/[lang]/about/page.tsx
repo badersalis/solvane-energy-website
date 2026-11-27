@@ -37,7 +37,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
             <ul className="mt-10 space-y-8">
               {a.values.map((v, i) => (
                 <li key={v.title} className="flex gap-5">
-                  <span className="tabular mt-1 text-sm font-medium text-lagoon">0{i + 1}</span>
+                  <span className="tabular mt-1 text-sm font-medium text-teal">0{i + 1}</span>
                   <div>
                     <h3 className="text-xl font-semibold tracking-tight text-ink">{v.title}</h3>
                     <p className="mt-2 leading-relaxed text-ink-muted">{v.text}</p>
